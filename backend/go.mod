@@ -1,6 +1,6 @@
 module github.com/marekful/webscp
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/asdine/storm/v3 v3.2.1
@@ -28,7 +28,7 @@ require (
 	golang.org/x/image v0.7.0
 	golang.org/x/oauth2 v0.7.0
 	golang.org/x/sys v0.7.0
-	golang.org/x/text v0.9.0
+	golang.org/x/text v0.39.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 	gopkg.in/yaml.v2 v2.4.0
 )
